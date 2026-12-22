@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+<radialGradient id="bg" cx=".5" cy=".2" r=".9"><stop offset="0" stop-color="#5a1022"/><stop offset=".55" stop-color="#2a0812"/><stop offset="1" stop-color="#14040a"/></radialGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9ec" stop-opacity=".35"/><stop offset="1" stop-color="#ffe9ec" stop-opacity="0"/></linearGradient>
+<linearGradient id="fold" x1="0" y1="0" x2="22" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect"><stop offset="0" stop-color="#8e0f24"/><stop offset=".55" stop-color="#5a0816"/><stop offset="1" stop-color="#2c030b"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3b4e" stop-opacity=".85"/><stop offset="1" stop-color="#ff3b4e" stop-opacity="0"/></radialGradient>
+<radialGradient id="pool" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd9de" stop-opacity=".4"/><stop offset="1" stop-color="#ffd9de" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="512" height="512" fill="url(#bg)"/>
+<path d="M196 0H316L430 470H82Z" fill="url(#beam)"/>
+<ellipse cx="256" cy="470" rx="200" ry="34" fill="url(#pool)"/>
+<path d="M0 0H86C70 140 60 330 74 512H0Z" fill="url(#fold)"/><path d="M512 0H426C442 140 452 330 438 512H512Z" fill="url(#fold)"/>
+<path d="M0 0H512V40C480 62 448 62 416 40C384 62 352 62 320 40C288 62 256 62 224 40C192 62 160 62 128 40C96 62 64 62 32 40C20 50 8 52 0 50Z" fill="url(#fold)"/>
+<g transform="translate(256 478) scale(2.55)">
+<ellipse cy="2" rx="50" ry="8" fill="#000" opacity=".6"/>
+<path d="M-40 0C-42 -70 -32 -128 0 -140C32 -128 42 -70 40 0Z" fill="#1c0610"/>
+<path d="M4 -139C32 -126 42 -70 40 0L14 0C20 -50 18 -110 4 -139Z" fill="#000" opacity=".45"/>
+<path d="M-8 -136C-30 -120 -38 -70 -37 -6" stroke="#ff3b4e" stroke-opacity=".6" stroke-width="3" fill="none" stroke-linecap="round"/>
+<ellipse cy="-104" rx="21" ry="23" fill="#050103"/>
+<circle cx="-8" cy="-105" r="14" fill="url(#glow)"/><circle cx="8" cy="-105" r="14" fill="url(#glow)"/>
+<ellipse cx="-8" cy="-105" rx="5" ry="2.8" transform="rotate(12 -8 -105)" fill="#ff5a68"/><ellipse cx="8" cy="-105" rx="5" ry="2.8" transform="rotate(-12 8 -105)" fill="#ff5a68"/>
+</g></svg>
